@@ -2,6 +2,7 @@
 
 $streamList = [
     stream_socket_client('tcp://localhost:8001'),
+    stream_socket_client('tcp://localhost:8002'),
     fopen('file.txt', 'r'),
     fopen('file2.txt', 'r'),
 ];
