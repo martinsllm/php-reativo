@@ -19,7 +19,7 @@
                 const div = document.createElement('div');
                 const inputValue = e.target.value;
                 
-                div.textContent = `Eu: ${inputValue}`;
+                div.textContent = `Me: ${inputValue}`;
                 output.append(div);
 
                 ws.send(inputValue);
@@ -30,7 +30,7 @@
 
         ws.addEventListener('message', message => {
             const div = document.createElement('div');
-            div.textContent = `Servidor: ${message.data}`;
+            div.textContent = `Other: ${message.data}`;
             output.append(div);
         });
     </script>
