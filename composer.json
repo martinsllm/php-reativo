@@ -1,6 +1,7 @@
 {
     "require": {
         "guzzlehttp/guzzle": "^7.2",
-        "react/event-loop": "^1.6.0"
+        "react/event-loop": "^1.6.0",
+        "cboden/ratchet": "^0.4.4"
     }
 }
